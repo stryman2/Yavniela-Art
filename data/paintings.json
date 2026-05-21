@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "title": "Morning Light",
+    "image_url": "/images/painting001.png",
+    "dimensions": "60 × 80 cm",
+    "price": "1,200",
+    "technique": "Oil on canvas",
+    "description": "A quiet study of early morning light falling across an interior. The composition explores stillness and the passage of time through warm, muted tones."
+  },
+  {
+    "id": "2",
+    "title": "Still Waters",
+    "image_url": "/images/painting002.png",
+    "dimensions": "50 × 70 cm",
+    "price": "980",
+    "technique": "Oil on linen",
+    "description": "Reflections on a calm surface become an abstraction of sky and land. A meditation on presence and depth."
+  },
+  {
+    "id": "3",
+    "title": "Ochre Field",
+    "image_url": "/images/painting003.png",
+    "dimensions": "80 × 60 cm",
+    "price": "1,450",
+    "technique": "Oil on canvas",
+    "description": "The geometry of agricultural land distilled into horizontal bands of colour. Heat, earth, and silence."
+  },
+  {
+    "id": "4",
+    "title": "Interior, Blue Hour",
+    "image_url": "/images/painting004.png",
+    "dimensions": "40 × 50 cm",
+    "price": "750",
+    "technique": "Oil on panel",
+    "description": "Dusk light transforms a familiar room into something quietly unfamiliar. An intimate portrait of an unoccupied space."
+  },
+  {
+    "id": "5",
+    "title": "Late Summer",
+    "image_url": "/images/painting005.jpg",
+    "dimensions": "70 × 90 cm",
+    "price": "1,800",
+    "technique": "Oil on canvas",
+    "description": "The heaviness of late-summer air rendered in layered, translucent glazes. Time suspended before the turn of the season."
+  }
+]

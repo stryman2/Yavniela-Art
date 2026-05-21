@@ -1,0 +1,163 @@
+export type Painting = {
+  id: string;
+  src: string;
+  title: string;
+  technique: string;
+  dimensions: string | null;
+  alt: string;
+};
+
+export const paintings: Painting[] = [
+  {
+    id: "YAV-015-ACC",
+    src: "/images/Yavni_15_80x80.jpg",
+    title: "YAV-015",
+    technique: "Acrylic on canvas",
+    dimensions: "80×80 cm",
+    alt: "Abstract acrylic painting on canvas, 80 by 80 centimetres, by Yavniela",
+  },
+   {
+    id: "YAV-018-ACC",
+    src: "/images/Yavni_18_80x60.jpg",
+    title: "YAV-018",
+    technique: "Acrylic on canvas",
+    dimensions: "80×60 cm",
+    alt: "Abstract acrylic painting on canvas, 80 by 60 centimetres, by Yavniela",
+  },
+    {
+    id: "YAV-014-MMC",
+    src: "/images/Yavni_14_80X100.jpg",
+    title: "YAV-014",
+    technique: "Mixed Media on Canvas",
+    dimensions: "80×100 cm",
+    alt: "Mixed media painting on canvas, 80 by 100 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-016-MMC",
+    src: "/images/Yavni_16_50x50.jpg",
+    title: "YAV-016",
+    technique: "Mixed Media on Canvas",
+    dimensions: "50×50 cm",
+    alt: "Mixed media painting on canvas, 50 by 50 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-024-MMC",
+    src: "/images/Yavni_24_70x50.jpeg",
+    title: "YAV-024",
+    technique: "Mixed Media on Canvas",
+    dimensions: "70×50 cm",
+    alt: "Mixed media painting on canvas, 70 by 50 centimetres, by Yavniela",
+  },
+    {
+    id: "YAV-002-MMC",
+    src: "/images/Yavni_02_70X100.jpg",
+    title: "YAV-002",
+    technique: "Mixed Media on Canvas",
+    dimensions: "70×100 cm",
+    alt: "Mixed media painting on canvas, 70 by 100 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-003-ACC",
+    src: "/images/Yavni_03.jpg",
+    title: "YAV-003",
+    technique: "Acrylic on canvas",
+    dimensions: null,
+    alt: "Abstract acrylic painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-004-ACC",
+    src: "/images/Yavni_04.jpg",
+    title: "YAV-004",
+    technique: "Acrylic on canvas",
+    dimensions: null,
+    alt: "Abstract acrylic painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-005-ACC",
+    src: "/images/Yavni_05.jpg",
+    title: "YAV-005",
+    technique: "Acrylic on canvas",
+    dimensions: null,
+    alt: "Abstract acrylic painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-007-ACC",
+    src: "/images/Yavni_07_70X100.jpg",
+    title: "YAV-007",
+    technique: "Acrylic on canvas",
+    dimensions: "70×100 cm",
+    alt: "Abstract acrylic painting on canvas, 70 by 100 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-010-ACC",
+    src: "/images/Yavni_10_70X100.jpg",
+    title: "YAV-010",
+    technique: "Acrylic on canvas",
+    dimensions: "70×100 cm",
+    alt: "Abstract acrylic painting on canvas, 70 by 100 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-011-ACC",
+    src: "/images/Yavni_11_60x70.jpg",
+    title: "YAV-011",
+    technique: "Acrylic on canvas",
+    dimensions: "60×70 cm",
+    alt: "Abstract acrylic painting on canvas, 60 by 70 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-012-ACC",
+    src: "/images/Yavni_12_60x70.jpg",
+    title: "YAV-012",
+    technique: "Acrylic on canvas",
+    dimensions: "60×70 cm",
+    alt: "Abstract acrylic painting on canvas, 60 by 70 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-013-ACC",
+    src: "/images/Yavni_13_80x60.jpg",
+    title: "YAV-013",
+    technique: "Acrylic on canvas",
+    dimensions: "80×60 cm",
+    alt: "Abstract acrylic painting on canvas, 80 by 60 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-017-ACC",
+    src: "/images/Yavni_17_45x55.jpg",
+    title: "YAV-017",
+    technique: "Acrylic on canvas",
+    dimensions: "45×55 cm",
+    alt: "Abstract acrylic painting on canvas, 45 by 55 centimetres, by Yavniela",
+  },
+  {
+    id: "YAV-019-ACC",
+    src: "/images/Yavni_19.jpg",
+    title: "YAV-019",
+    technique: "Acrylic on canvas",
+    dimensions: null,
+    alt: "Abstract acrylic painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-020-MMC",
+    src: "/images/Yavni_20.jpg",
+    title: "YAV-020",
+    technique: "Mixed Media on Canvas",
+    dimensions: null,
+    alt: "Mixed media painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-021-MMC",
+    src: "/images/Yavni_21.jpg",
+    title: "YAV-021",
+    technique: "Mixed Media on Canvas",
+    dimensions: null,
+    alt: "Mixed media painting on canvas by Yavniela",
+  },
+  {
+    id: "YAV-022-MMC",
+    src: "/images/Yavni_22.jpg",
+    title: "YAV-022",
+    technique: "Mixed Media on Canvas",
+    dimensions: null,
+    alt: "Mixed media painting on canvas by Yavniela",
+  }
+];
