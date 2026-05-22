@@ -1,12 +1,17 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   return (
-    <header className="pt-10 pb-6 text-center">
+<header className="pt-10 pb-6 text-center">
       <Link href="/" className="inline-block mb-5">
-        <h1 className="text-2xl tracking-[0.3em] uppercase font-normal">
-          Yavniela Gross
-        </h1>
+        <Image
+          src="/images/signature.png"
+          alt="Yavniela Gross Signature"
+          width={170}
+          height={57}
+          className="w-[170px] h-auto max-w-full"
+        />
       </Link>
       <nav>
         <ul className="flex justify-center gap-10 list-none">

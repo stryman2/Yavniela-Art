@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="flex flex-col items-center px-4 pb-16">
-      <h1 className="text-2xl tracking-[0.3em] uppercase font-normal mb-6">
+      <h1 className="text-2xl tracking-[0.3em] uppercase font-normal mb-6 text-center">
         Abstract Paintings
       </h1>
       <div className="relative w-full">
