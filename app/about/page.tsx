@@ -38,12 +38,12 @@ export default function AboutPage() {
         <div>
           {/* Bio */}
           <section className="mb-14">
-            <h2 className="text-xs tracking-[0.2em] uppercase text-neutral-800 mb-6">
+            <h2 className="text-sm tracking-[0.2em] uppercase text-black mb-6">
               Biography
             </h2>
             <ul className="space-y-3">
-              {bio.map((line) => (
-                <li key={line} className="text-lg font-normal leading-relaxed">
+              {bio.map((line) => (  
+                <li key={line} className="text-lg font-medium leading-relaxed text-black ">
                   {line}
                 </li>
               ))}
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
           {/* Exhibitions */}
           <section>
-            <h2 className="text-xs tracking-[0.2em] uppercase text-stone-800 mb-6">
+            <h2 className="text-sm tracking-[0.2em] uppercase text-stone-800 mb-6">
               Exhibitions
             </h2>
             <ul className="space-y-3">

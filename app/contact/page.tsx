@@ -81,7 +81,7 @@ export default function ContactPage() {
 
           <button
             type="submit"
-            className="px-8 py-3 bg-[#A8C383] text-sm tracking-[0.3em] uppercase text-white font-black hover:bg-[#b6d7a8] transition-colors duration-200 mt-4"
+            className="px-8 py-3 bg-[#A8C383] text-sm tracking-[0.3em] uppercase text-white font-black hover:bg-[#b6d7a8] transition-colors duration-200 mt-4 [-webkit-text-stroke:0.5px_white]"
           >
             Send
           </button>

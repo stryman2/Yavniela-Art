@@ -24,7 +24,7 @@ export default function Navbar() {
             <li key={href}>
               <Link
                 href={href}
-                className="italic text-base tracking-widest hover:opacity-50 transition-opacity duration-200"
+                className="italic text-lg tracking-widest hover:opacity-50 transition-opacity duration-200"
               >
                 {label}
               </Link>
