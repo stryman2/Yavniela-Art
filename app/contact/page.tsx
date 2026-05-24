@@ -4,14 +4,57 @@ import { useState } from "react";
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
+  const [status, setStatus] = useState<{ success: boolean; message: string } | null>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // הדבק את המפתח שקיבלת מ-Web3Forms בין הגרשיים כאן:
+  const WEB3FORMS_KEY = "9c08e1e4-11ff-4390-b8e7-7a8dd6796bfd";
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // submission logic goes here
+    setIsSubmitting(true);
+    setStatus(null);
+
+    // בדיקה בסיסית שהשדות לא ריקים
+    if (!form.name || !form.email || !form.message) {
+      setStatus({ success: false, message: "Please fill out all required fields." });
+      setIsSubmitting(false);
+      return;
+    }
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          name: form.name,
+          email: form.email,
+          subject: form.subject || "New Inquiry from Art Website",
+          message: form.message,
+        }),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        setStatus({ success: true, message: "Thank you! Your message has been sent successfully." });
+        setForm({ name: "", email: "", subject: "", message: "" }); // איפוס הטופס
+      } else {
+        setStatus({ success: false, message: result.message || "Something went wrong. Please try again." });
+      }
+    } catch (error) {
+      setStatus({ success: false, message: "Failed to send message. Please check your connection." });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const fieldClass =
@@ -22,11 +65,13 @@ export default function ContactPage() {
   return (
     <main className="flex-1 flex items-start justify-center px-6 py-16 md:py-24">
       <div className="w-full max-w-[600px]">
-        <h1 className="text-3xl font-normal text-stone-800 mb-12 italic">For pricing, availability, and private acquisitions, please inquire below</h1>
+        <h1 className="text-3xl font-normal text-stone-800 mb-12 italic">
+          For pricing, availability, and private acquisitions, please inquire below
+        </h1>
 
         <form onSubmit={handleSubmit} className="space-y-10">
           <div className="space-y-2">
-            <label htmlFor="name" className={labelClass}>Name</label>
+            <label htmlFor="name" className={labelClass}>Name *</label>
             <input
               id="name"
               name="name"
@@ -36,11 +81,12 @@ export default function ContactPage() {
               value={form.name}
               onChange={handleChange}
               className={fieldClass}
+              disabled={isSubmitting}
             />
           </div>
 
           <div className="space-y-2">
-            <label htmlFor="email" className={labelClass}>Email</label>
+            <label htmlFor="email" className={labelClass}>Email *</label>
             <input
               id="email"
               name="email"
@@ -50,6 +96,7 @@ export default function ContactPage() {
               value={form.email}
               onChange={handleChange}
               className={fieldClass}
+              disabled={isSubmitting}
             />
           </div>
 
@@ -63,11 +110,12 @@ export default function ContactPage() {
               value={form.subject}
               onChange={handleChange}
               className={fieldClass}
+              disabled={isSubmitting}
             />
           </div>
 
           <div className="space-y-2">
-            <label htmlFor="message" className={labelClass}>Message</label>
+            <label htmlFor="message" className={labelClass}>Message *</label>
             <textarea
               id="message"
               name="message"
@@ -76,14 +124,22 @@ export default function ContactPage() {
               value={form.message}
               onChange={handleChange}
               className={`${fieldClass} resize-none`}
+              disabled={isSubmitting}
             />
           </div>
 
+          {status && (
+            <div className={`text-sm tracking-wide ${status.success ? "text-green-600" : "text-red-600"}`}>
+              {status.message}
+            </div>
+          )}
+
           <button
             type="submit"
-            className="px-8 py-3 bg-[#A8C383] text-sm tracking-[0.3em] uppercase text-white font-black hover:bg-[#b6d7a8] transition-colors duration-200 mt-4 [-webkit-text-stroke:0.5px_white]"
+            disabled={isSubmitting}
+            className="px-8 py-3 bg-[#A8C383] text-sm tracking-[0.3em] uppercase text-white font-black hover:bg-[#b6d7a8] transition-colors duration-200 mt-4 [-webkit-text-stroke:0.5px_white] disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            Send
+            {isSubmitting ? "Sending..." : "Send"}
           </button>
         </form>
       </div>
