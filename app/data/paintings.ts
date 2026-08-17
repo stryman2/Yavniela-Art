@@ -73,14 +73,6 @@ export const paintings: Painting[] = [
     alt: "Abstract acrylic painting on canvas by Yavniela",
   },
   {
-    id: "YAV-005-ACC",
-    src: "/images/Yavni_05.jpg",
-    title: "YAV-005",
-    technique: "Acrylic on canvas",
-    dimensions: null,
-    alt: "Abstract acrylic painting on canvas by Yavniela",
-  },
-  {
     id: "YAV-007-ACC",
     src: "/images/Yavni_07_70X100.jpg",
     title: "YAV-007",
